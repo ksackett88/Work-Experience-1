@@ -43,6 +43,11 @@
           <label for="message">How can we help?</label>
           <textarea id="message" name="message" required></textarea>
 
+          <div class="form-subject" aria-hidden="true">
+            <label for="subject">Leave this field empty</label>
+            <input type="text" id="subject" name="subject" tabindex="-1" autocomplete="off">
+          </div>
+
           <button class="btn" type="submit">Send message</button>
           <p class="form-status" id="form-status" role="status"></p>
         </form>

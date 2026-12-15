@@ -683,6 +683,12 @@ img {
   resize: vertical;
 }
 
+/* Spam check: only bots should find and fill in this field */
+.form-subject {
+  position: absolute;
+  left: -9999px;
+}
+
 .form-status {
   margin-top: 16px;
   font-weight: 700;
